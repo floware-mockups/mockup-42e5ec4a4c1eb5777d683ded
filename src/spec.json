@@ -1,0 +1,263 @@
+{
+  "title": "Prenotazioni delle sale riunioni",
+  "description": "Calendario settimanale per consultare le prenotazioni e registrare l’uso delle sale dell’ufficio.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni raggruppate per giorno e orario, con stato e sala assegnata.",
+      "metrics": [
+        {
+          "label": "Prenotazioni in settimana",
+          "value": "12"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        },
+        {
+          "label": "In attesa di conferma",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "09:00",
+          "Lumo",
+          "Settore Vela",
+          "Confermata"
+        ],
+        [
+          "12/05/2025",
+          "11:00",
+          "Nubi",
+          "Unità Ramo",
+          "Confermata"
+        ],
+        [
+          "13/05/2025",
+          "10:00",
+          "Vela",
+          "Gruppo Lume",
+          "In attesa"
+        ],
+        [
+          "13/05/2025",
+          "14:00",
+          "Lumo",
+          "Servizio Nubi",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "09:30",
+          "Ramo",
+          "Settore Lumo",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "11:30",
+          "Nubi",
+          "Unità Vela",
+          "Annullata"
+        ],
+        [
+          "15/05/2025",
+          "10:00",
+          "Vela",
+          "Gruppo Nubi",
+          "Confermata"
+        ],
+        [
+          "15/05/2025",
+          "15:00",
+          "Lumo",
+          "Servizio Ramo",
+          "In attesa"
+        ],
+        [
+          "16/05/2025",
+          "09:00",
+          "Nubi",
+          "Settore Vela",
+          "Confermata"
+        ],
+        [
+          "16/05/2025",
+          "13:30",
+          "Ramo",
+          "Unità Lume",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente"
+      ]
+    },
+    {
+      "id": "sale-riunioni",
+      "title": "Sale riunioni",
+      "description": "Elenco degli spazi prenotabili e delle dotazioni disponibili.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "4"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "52 posti"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità"
+      ],
+      "rows": [
+        [
+          "Lumo",
+          "12",
+          "Schermo, lavagna",
+          "Disponibile"
+        ],
+        [
+          "Nubi",
+          "8",
+          "Schermo",
+          "Disponibile"
+        ],
+        [
+          "Vela",
+          "20",
+          "Videoconferenza, lavagna",
+          "Disponibile"
+        ],
+        [
+          "Ramo",
+          "12",
+          "Lavagna, tavolo modulare",
+          "Manutenzione"
+        ],
+        [
+          "Lumo",
+          "12",
+          "Schermo, lavagna",
+          "Disponibile"
+        ],
+        [
+          "Nubi",
+          "8",
+          "Schermo",
+          "Disponibile"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Consulta le richieste ricevute e il relativo esito organizzativo.",
+      "metrics": [
+        {
+          "label": "Richieste da valutare",
+          "value": "2"
+        },
+        {
+          "label": "Confermate",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Richiedente",
+        "Data",
+        "Ora",
+        "Sala richiesta",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Settore Vela",
+          "12/05/2025",
+          "09:00",
+          "Lumo",
+          "Confermata"
+        ],
+        [
+          "Unità Ramo",
+          "12/05/2025",
+          "11:00",
+          "Nubi",
+          "Confermata"
+        ],
+        [
+          "Gruppo Lume",
+          "13/05/2025",
+          "10:00",
+          "Vela",
+          "In attesa"
+        ],
+        [
+          "Servizio Nubi",
+          "13/05/2025",
+          "14:00",
+          "Lumo",
+          "Confermata"
+        ],
+        [
+          "Settore Lumo",
+          "14/05/2025",
+          "09:30",
+          "Ramo",
+          "Confermata"
+        ],
+        [
+          "Unità Vela",
+          "14/05/2025",
+          "11:30",
+          "Nubi",
+          "Annullata"
+        ],
+        [
+          "Gruppo Nubi",
+          "15/05/2025",
+          "10:00",
+          "Vela",
+          "Confermata"
+        ],
+        [
+          "Servizio Ramo",
+          "15/05/2025",
+          "15:00",
+          "Lumo",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Richiedente",
+        "Data",
+        "Ora",
+        "Sala richiesta"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
